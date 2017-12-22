@@ -30,3 +30,46 @@
 * Encargado: **Alejandro Alemañ Arnau**  
 * Tamaño: M (2 Puntos)  
 * Como usuario quiero poder establecer una prioridad a cada tarea para organizarlas por orden de importancia
+
+# Informe de la metodología seguida
+
+## Evolución tablero [Trello](https://trello.com/b/7K40DubB/mads-equipo3)
+
+### Inicio
+
+### Semana 1
+
+### Semana 2
+
+### Semana 3
+
+### Semana 4
+
+### Fin
+
+# Gráficas acerca del sprint
+
+## Resumen
+
+#  Reuniones Scrum
+
+## Semana 1
+Elección de las Tareas. Debate acerca de las tareas para generar una aplicación completa y enlazada (que las tareas tenga relación entre si para que quede mas completa).
+
+## Semana 2
+Comentar los objetivos de cada historia de usuario. Ayuda a la hora de generar los Issue de cada historia.
+
+## Semana 3
+Se comentó los problemas encontrados y propuestas para incluir en diversos apartados como diseño de interfaz y relación entre las Historias de Usuario. Se realizaron cambios de funcionamiento para pulir unos errores en el diseño de los Issue.
+
+## Semana 4
+Cada usuario comentó su opinión acerca del desarrollo de estas 4 semanas y se comenzó a escribir el borrado acerca del Sprint.
+
+# Retrospectiva
+
+## Que ha ido bien
+
+
+## Mejorable
+
+## Mal
